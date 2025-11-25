@@ -3,7 +3,6 @@ package org.vestrin.wrappers;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.SerializationFeature;
-import javafx.scene.control.Label;
 import org.vestrin.entities.Member;
 
 import java.io.File;

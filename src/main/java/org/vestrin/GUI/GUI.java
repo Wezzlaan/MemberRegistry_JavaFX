@@ -10,11 +10,8 @@ import javafx.scene.control.TextArea;
 import javafx.scene.control.TextField;
 import javafx.scene.layout.*;
 import javafx.scene.text.Font;
-import javafx.scene.text.Text;
 import javafx.stage.Stage;
 import org.vestrin.wrappers.MemberWrapper;
-
-import java.io.IOException;
 
 public class GUI {
     private final MemberWrapper memberWrapper;
@@ -31,6 +28,7 @@ public class GUI {
     private final Button store = new Button("Lagra");
     private final Button showAll = new Button("Visa medlemmar");
     private final Button clearAll = new Button("Rensa medlemslistan.");
+    private final Button counterButton = new Button("Starta räkning");
     private final GridPane gridPane = new GridPane();
     private final BorderPane borderPane = new BorderPane();
     private final TextArea memberDisplay = new TextArea();
@@ -99,6 +97,8 @@ public class GUI {
 
         VBox leftBox = memberConfirmationBox();
         VBox rightBox = clearAllBox();
+        VBox rightBox2 = counterButtonBox();
+        rightBox2.setPadding(new Insets(10));
 
         bottomRow.add(leftBox, 0, 0);
         bottomRow.add(rightBox, 1, 0);
@@ -121,6 +121,13 @@ public class GUI {
         clearAllBox.getChildren().addAll(clearAll);
         clearAllBox.setAlignment(Pos.CENTER);
         return clearAllBox;
+    }
+
+    private VBox counterButtonBox(){
+        VBox counterBox = new VBox();
+        counterBox.getChildren().addAll(counterButton);
+        counterBox.setAlignment(Pos.CENTER);
+        return counterBox;
     }
 
     public void buttonPressHandler() {
