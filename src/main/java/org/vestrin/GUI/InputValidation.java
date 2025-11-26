@@ -6,7 +6,7 @@ public class InputValidation {
 
     public InputValidation(){}
 
-    protected boolean isValidName(String text) {
+    public boolean isValidName(String text) {
         for (char c : text.toCharArray()) {
             if (!Character.isLetter(c) && c != '-' && c != ' '){
                 return false;
@@ -15,7 +15,7 @@ public class InputValidation {
         return true;
     }
 
-    protected boolean isValidNumber(String number) {
+    public boolean isValidNumber(String number) {
         char[] chars = number.toCharArray();
         if (chars.length != 10){
             return false;
@@ -29,7 +29,7 @@ public class InputValidation {
         return true;
     }
 
-    protected boolean isEmptyTextField(TextField firstNameField, TextField lastNameField,
+    public boolean isEmptyTextField(TextField firstNameField, TextField lastNameField,
                                        TextField phoneNumField, TextField addressField){
 
         return firstNameField.getText().isEmpty() || lastNameField.getText().isEmpty() ||
